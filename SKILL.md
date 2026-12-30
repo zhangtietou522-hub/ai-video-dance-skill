@@ -1,3 +1,12 @@
+---
+name: ai-video-dance-skill
+description: Use when producing vertical AI dance videos with a locked character face and body, checking first frames, or reviewing generated video quality.
+metadata:
+  category: video
+  triggers: AI跳舞视频, 锁脸, 竖屏视频, 首帧检查, 抽帧质检
+  tags: [ai-video, agent-skill, prompt-engineering]
+---
+
 # 竖屏跳舞视频生产技能
 
 ## 人物锁定模板
